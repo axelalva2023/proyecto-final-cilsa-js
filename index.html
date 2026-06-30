@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./css/estilos.css">
+    <title>Lista de tareas - Cilsa</title>
+</head>
+<body>
+    <h3 id="contador" style="color: red;"></h3>
+    <h1>Bienvenido señor usuario: Lista de tareas - Cilsa</h1>
+    <div class="formulario">
+        <form action="" id="formulario">
+        <h3 id="titulo">Complete el formulario</h3>
+        <label for="">Ingrese el nombre del producto:</label><input type="text" id="inputNombre">
+        <span id="span-nombre" style="color: red;"></span>
+        <label for="">Ingrese el precio del producto:</label><input type="text" id="inputPrecio">
+        <span id="span-precio" style="color: red;"></span>
+        <label for="">Ingrese la foto del producto en formato enlace:</label><input type="text" id="inputImagen">
+        <span id="span-enlace" style="color: red;"></span>
+        <label for="">Ingrese la categoria:</label><select name="" id="select">
+            <option value="verduleria">Verduleria</option>
+            <option value="electronica">Electronica</option>
+            <option value="bebidas">Bebidas</option>
+        </select>
+        <input type="submit" id="boton" value="Agregar">
+    </form>
+    </div>
+    <div class="contenedor-productos" id="caja-productos">
+
+    </div>
+
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
